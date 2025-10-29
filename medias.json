@@ -1,0 +1,34 @@
+[
+    {
+        "type": "Film",
+        "titre": "The Conjuring: Last Rites",
+        "annee": "2025",
+        "realisateur": "Michael Chaves",
+        "genre": "Horreur/Religieux"
+    },
+    {
+        "type": "Serie",
+        "titre": "Stranger Things",
+        "annee": "N/A",
+        "createur": "The Duffer Brothers",
+        "saisons": "5",
+        "episodes": "42",
+        "genre": "Horreur/Sci-Fi/Mystere"
+    },
+    {
+        "type": "Film",
+        "titre": "Final Destination Bloodlines",
+        "annee": "2025",
+        "realisateur": "Zach Lipovsky & Adam Stein",
+        "genre": "Horreur"
+    },
+    {
+        "type": "Serie",
+        "titre": "Stiletto",
+        "annee": "N/A",
+        "createur": "Ender Emir",
+        "saisons": "1",
+        "episodes": "90",
+        "genre": "Crime/Romance/Drame"
+    }
+]
